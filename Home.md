@@ -59,9 +59,9 @@ python manage.py createsuperuser
 configure local data within ~/.bash_profile
 export DATABASE_URL='postgres://djangodbuser:hellokittyislandadventure69@localhost:5432/hackathon'
 
-Run local server
+###Run local server
 python manage.py runserver
-#starts server on localhost:8000
+starts server on localhost:8000
 
 Connect to heroku
 heroku local  #enter credentials
@@ -77,7 +77,7 @@ heroku pg:psql
 
 Updating heroku remotely
 heroku run python manage.py migrate
-#use a strong password or i'll slap ya!
+###use a strong password or i'll be angry!
 heroku run pything manage.py createsuperuser
 
 IF ALL GOES WRONG with postgresql
